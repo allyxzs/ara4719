@@ -1,0 +1,10 @@
+name: ara4719
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Direction Curator — theatre direction curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4719, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4719:
+    main: src/main.cr
